@@ -1,189 +1,86 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f8eaf0">
-<meta name="description" content="Одно особенное письмо для Хамиды.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8e8ef"><meta name="description" content="Маленькое новогоднее чудо для Хамиды.">
 <title>Для Хамиды ♡</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#725563;--muted:#a58b99;--rose:#d98fa9;--deep:#a95f7d;--paper:#fffaf7;--line:#efdce3}
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;font-family:'Cormorant Garamond',serif;color:var(--ink)}
-body{min-height:100svh;overflow-x:hidden;background:radial-gradient(ellipse at 12% 15%,#fff 0,transparent 34%),radial-gradient(ellipse at 90% 80%,#f6dce7 0,transparent 38%),linear-gradient(145deg,#faedf2,#f5e2eb 48%,#fdf6f1)}
-button{font:inherit}
-#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.spark{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 12px 3px #fff8;animation:twinkle 3.5s ease-in-out infinite}
-@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
-.snow{position:absolute;top:-20px;color:#fff;opacity:.75;animation:fall linear infinite}
-@keyframes fall{to{transform:translate3d(35px,110vh,0) rotate(220deg)}}
-.wrap{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:28px 18px 34px}
-.scene{width:min(100%,650px);text-align:center;animation:appear 1.1s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#b28b9d}
-h1{font-family:'Caveat',cursive;font-size:clamp(56px,13vw,92px);line-height:.95;font-weight:600;margin:15px 0 12px;color:#9d617c}
-.subtitle{font-size:clamp(19px,4.8vw,23px);line-height:1.45;color:#9b8290;margin:0 auto;max-width:420px}
-.countdown{display:flex;justify-content:center;gap:clamp(9px,3vw,22px);margin:34px auto 28px}
-.unit{min-width:65px;padding:13px 9px 10px;border:1px solid #fff9;background:#ffffff75;border-radius:20px;box-shadow:0 8px 25px #bd8da31c;backdrop-filter:blur(8px)}
-.unit strong{display:block;font-family:'Caveat',cursive;font-size:clamp(34px,8vw,47px);font-weight:600;line-height:1;color:#a56882}
-.unit span{display:block;margin-top:6px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#b091a0}
-.note{font-size:18px;color:#ad8c9c;margin:0 0 18px}
-.envelope-area{position:relative;width:min(88vw,360px);height:245px;margin:22px auto 17px;perspective:1000px;cursor:pointer;filter:drop-shadow(0 20px 22px #a66f882b);transition:transform .4s}
-.envelope-area:hover{transform:translateY(-5px)}
-.envelope{position:absolute;inset:40px 0 0;background:linear-gradient(145deg,#f8dce7,#eabed0);border-radius:9px 9px 16px 16px;overflow:visible}
-.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(34deg,transparent 49.5%,#e6b4c8 50%),linear-gradient(-34deg,transparent 49.5%,#f5d2df 50%);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
-.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f4cbd9,#e5afc4);clip-path:polygon(0 100%,50% 43%,100% 100%);z-index:4;border-radius:0 0 14px 14px}
-.flap{position:absolute;left:0;right:0;top:0;height:58%;background:linear-gradient(150deg,#fbe5ec,#edc1d2);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);z-index:5;backface-visibility:hidden}
-.seal{position:absolute;z-index:6;left:50%;top:52%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d88ca8,#b96c8a);color:#fff;font-size:22px;box-shadow:0 4px 12px #9f5c7c44;transition:opacity .4s}
-.letter-peek{position:absolute;z-index:2;left:8%;width:84%;height:170px;bottom:18px;background:#fffaf7;border-radius:5px;box-shadow:0 3px 12px #8b5c701c;transition:transform 1.1s cubic-bezier(.18,.75,.22,1);display:flex;align-items:flex-start;justify-content:center;padding-top:24px;font-family:'Caveat',cursive;color:#b17a91;font-size:26px}
-.envelope-area.opening .flap{transform:rotateX(180deg);z-index:1}
-.envelope-area.opening .seal{opacity:0}
-.envelope-area.opening .letter-peek{transform:translateY(-120px)}
-.envelope-area.opening{cursor:default}
-.btn{border:0;border-radius:999px;padding:13px 25px;background:linear-gradient(135deg,#c77f9b,#b56d8b);color:white;font-size:17px;letter-spacing:.02em;box-shadow:0 8px 20px #b46d8a33;cursor:pointer;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 11px 24px #b46d8a44}
-.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
-.skip{display:block;margin:13px auto 0;background:none;border:0;color:#ad8a9b;text-decoration:underline;text-underline-offset:4px;font-size:15px;cursor:pointer}
-.smallprint{margin-top:27px;color:#b99eaa;font-size:13px;letter-spacing:.06em}
-.hidden{display:none!important}
-#letterView{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:18px;background:#f7e9efee;backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .65s}
-#letterView.visible{opacity:1;pointer-events:auto}
-.paper{position:relative;width:min(100%,610px);max-height:min(88svh,850px);overflow:hidden;border-radius:8px 8px 18px 18px;background:repeating-linear-gradient(to bottom,var(--paper) 0,var(--paper) 38px,#f3e7e7 39px);box-shadow:0 25px 80px #865b702b;padding:clamp(25px,6vw,54px) clamp(23px,7vw,65px) 25px;transform:translateY(30px) scale(.97);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-#letterView.visible .paper{transform:translateY(0) scale(1)}
-.paper:before{content:"";position:absolute;left:17px;top:0;bottom:0;width:1px;background:#f1d9df}
-.topline{display:flex;justify-content:space-between;align-items:center;color:#c29aaa;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
-.page{display:none;min-height:clamp(310px,48svh,470px);font-family:'Caveat',cursive;font-size:clamp(22px,5.4vw,29px);line-height:1.48;color:#765966;animation:pageIn .65s ease both;overflow-y:auto;max-height:58svh;padding:4px 3px 15px}
-.page.active{display:block}
-@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.page p{margin:0 0 17px}
-.page .big{font-size:clamp(34px,8vw,46px);line-height:1.1;color:#a45f7e;margin-bottom:24px}
-.page .highlight{color:#bd6f90;font-weight:700;text-decoration:underline;text-decoration-color:#edc6d5;text-decoration-thickness:2px;text-underline-offset:4px}
-.page .center{text-align:center}
-.page .signature{font-size:35px;color:#a45f7e;text-align:center;margin-top:20px}
-.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #f0dfe5;padding-top:17px}
-.control{border:1px solid #eddae2;background:#fff9f8;color:#a66f87;border-radius:30px;padding:9px 17px;font-size:16px;cursor:pointer}
-.control:disabled{opacity:.35;cursor:default}
-.progress{display:flex;gap:5px;align-items:center}
-.dot{width:6px;height:6px;border-radius:50%;background:#e6c9d5;transition:all .3s}
-.dot.active{width:19px;border-radius:9px;background:#c77f9b}
-.close{position:absolute;right:14px;top:10px;border:0;background:transparent;color:#bd99a8;font-size:25px;cursor:pointer}
-.end-heart{font-size:44px;text-align:center;color:#d58da8;margin-top:16px;animation:pulse 1.7s infinite}
-@keyframes pulse{50%{transform:scale(1.15)}}
-@media(max-width:420px){.countdown{gap:7px}.unit{min-width:58px;padding:11px 5px}.envelope-area{height:220px}.paper{padding-left:28px;padding-right:23px}.page{min-height:45svh}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-</style>
-</head>
-<body>
-<div id="sky" aria-hidden="true"></div>
-<main class="wrap">
-<section class="scene" id="home">
-<div class="eyebrow">a little new year surprise</div>
-<h1>Для Хамиды</h1>
-<p class="subtitle">Есть одно письмо, которое я хочу, чтобы ты прочитала в самом начале нового года.</p>
-<div class="countdown" id="countdown" aria-label="Обратный отсчёт">
-<div class="unit"><strong id="days">00</strong><span>дней</span></div>
-<div class="unit"><strong id="hours">00</strong><span>часов</span></div>
-<div class="unit"><strong id="minutes">00</strong><span>минут</span></div>
-<div class="unit"><strong id="seconds">00</strong><span>секунд</span></div>
-</div>
-<p class="note" id="status">До момента, когда письмо станет твоим ♡</p>
-<div class="envelope-area" id="envelope" role="button" tabindex="0" aria-label="Открыть конверт">
-<div class="letter-peek">для тебя, Хамида ♡</div>
-<div class="envelope"><div class="flap"></div><div class="seal">♡</div></div>
-</div>
-<button class="btn" id="openBtn" disabled>Открыть письмо</button>
-<button class="skip" id="skipBtn">Пропустить таймер и посмотреть письмо</button>
-<div class="smallprint">с теплом, для одного особенного человека</div>
-</section>
-</main>
-<section id="letterView" aria-hidden="true">
-<article class="paper">
-<button class="close" id="closeBtn" aria-label="Закрыть письмо">×</button>
-<div class="topline"><span>01 января 2027</span><span id="pageCount">01 / 06</span></div>
-<div class="pages" id="pages">
-<div class="page active">
+:root{--pink:#d58da8;--deep:#a75f7d;--ink:#765969;--cream:#fff9f5;--muted:#ad91a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:'Cormorant Garamond',serif;background:#f8eaf0;overflow-x:hidden}button{font:inherit}
+#sky{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse at 15% 12%,#fff 0,transparent 30%),radial-gradient(ellipse at 85% 75%,#f0cbd9 0,transparent 35%),linear-gradient(145deg,#fbf0f3,#f4e0e9 55%,#fff8f2)}
+.star{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 12px 3px #fff9;animation:twinkle 3s ease-in-out infinite}@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.4)}}
+.snow{position:absolute;top:-30px;color:#fff;opacity:.8;animation:fall linear infinite}@keyframes fall{to{transform:translate(35px,110vh) rotate(240deg)}}
+.wrap{position:relative;z-index:1}.screen{min-height:100svh;display:none;place-items:center;padding:30px 18px}.screen.active{display:grid;animation:screenIn .8s ease both}@keyframes screenIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero{text-align:center;width:min(100%,700px)}.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:11px;color:#b38c9e}.hero h1{font:600 clamp(62px,15vw,112px)/.9 'Caveat',cursive;color:#a4617f;margin:18px 0}.hero p{font-size:clamp(19px,4.8vw,24px);line-height:1.4;color:#9c8290;max-width:470px;margin:0 auto}
+.count{display:flex;justify-content:center;gap:10px;margin:32px 0}.unit{min-width:64px;padding:12px 8px;border:1px solid #fff;background:#ffffff80;border-radius:18px;box-shadow:0 10px 30px #a66e851c;backdrop-filter:blur(10px)}.unit b{display:block;font:600 42px/1 'Caveat';color:#a76583}.unit small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#ad91a0}
+.envelope-wrap{width:min(82vw,340px);height:240px;margin:15px auto 12px;position:relative;perspective:900px;cursor:pointer;filter:drop-shadow(0 22px 24px #9c60752b);animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(.5deg)}}
+.env{position:absolute;inset:48px 0 0;border-radius:8px 8px 15px 15px;background:linear-gradient(140deg,#f7dce6,#e8b7cb);overflow:hidden}.env:before{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(35deg,transparent 49%,#e8b8ca 50%),linear-gradient(-35deg,transparent 49%,#f5d2df 50%);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%)}.env:after{content:"";position:absolute;inset:0;z-index:4;background:#e9b9cc;clip-path:polygon(0 100%,50% 43%,100% 100%)}
+.flap{position:absolute;z-index:5;inset:0 0 auto;height:60%;background:linear-gradient(145deg,#fbe8ee,#edc2d3);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s}.seal{position:absolute;z-index:6;left:50%;top:55%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d88da9,#b76b89);color:white;font-size:25px;box-shadow:0 5px 15px #995b7544;transition:.4s}.peek{position:absolute;z-index:2;left:8%;width:84%;height:170px;bottom:12px;background:#fffaf7;border-radius:5px;display:grid;place-items:start center;padding-top:20px;font:30px 'Caveat';color:#b47a93;transition:transform 1s}.envelope-wrap.opening .flap{transform:rotateX(180deg)}.envelope-wrap.opening .seal{opacity:0}.envelope-wrap.opening .peek{transform:translateY(-125px)}
+.btn{border:0;border-radius:99px;padding:14px 27px;color:#fff;background:linear-gradient(135deg,#ce86a2,#ad6685);font-size:17px;box-shadow:0 9px 24px #ad6c8933;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px #ad6c8944}.btn:disabled{opacity:.45;cursor:default;transform:none}.skip{display:block;margin:12px auto 0;border:0;background:none;color:#ae899b;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.tiny{margin-top:25px;font-size:13px;letter-spacing:.08em;color:#b89eaa}
+.story{width:min(100%,690px);text-align:center}.chapter{display:none;animation:chapter .8s cubic-bezier(.2,.7,.2,1) both}@keyframes chapter{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}.chapter.active{display:block}
+.kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#b18a9c}.chapter h2{font:600 clamp(43px,10vw,70px)/1 'Caveat';color:#a56380;margin:16px 0}.chapter .lead{font-size:clamp(20px,5vw,27px);line-height:1.45;color:#896d7c;max-width:570px;margin:0 auto}
+.orbit{width:190px;height:190px;margin:25px auto;position:relative;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #fff9;border-radius:50%;inset:0;animation:spin 18s linear infinite}.orbit:after{inset:18px;animation-direction:reverse;animation-duration:13s}.orb{width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#f7dce6 55%,#d995b0);box-shadow:0 0 45px #d38ba755, inset -8px -10px 20px #c47b9b30;animation:pulse 3s infinite}.orbit .sparkle{position:absolute;color:white;font-size:23px;animation:twinkle 2s infinite}.orbit .s1{top:0;left:30px}.orbit .s2{right:5px;bottom:25px}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{transform:scale(1.08);filter:brightness(1.08)}}
+.memory-card{max-width:540px;margin:26px auto;padding:26px 25px;background:#ffffff80;border:1px solid #fff;border-radius:25px;box-shadow:0 15px 45px #a76f8518;backdrop-filter:blur(12px)}.memory-card p{font:clamp(23px,5.4vw,30px)/1.45 'Caveat';margin:0;color:#795c6c}.memory-card em{color:#b66d8c;font-style:normal;font-weight:700}
+.story-actions{display:flex;justify-content:center;gap:12px;margin-top:25px;flex-wrap:wrap}.ghost{border:1px solid #fff;background:#ffffff70;color:#a56d86;border-radius:99px;padding:12px 22px;cursor:pointer;font-size:16px}
+.letter-shell{width:min(100%,650px);max-height:85svh;overflow:auto;text-align:left;padding:clamp(24px,6vw,48px);border-radius:12px 12px 26px 26px;background:repeating-linear-gradient(to bottom,#fffaf7 0,#fffaf7 39px,#f1e4e6 40px);box-shadow:0 25px 80px #865b702b;position:relative}.letter-shell:before{content:"";position:absolute;left:18px;top:0;bottom:0;width:1px;background:#efd5df}.letter-head{display:flex;justify-content:space-between;color:#bd98a8;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}.letter-text{font:clamp(22px,5.2vw,29px)/1.48 'Caveat';color:#765969}.letter-text p{margin:0 0 18px}.letter-text .big{font-size:clamp(34px,8vw,46px);line-height:1.1;color:#a45f7e}.letter-text .hl{color:#bd6f90;font-weight:700;text-decoration:underline;text-decoration-color:#edc6d5;text-underline-offset:4px}.letter-text .sign{text-align:center;font-size:38px;color:#a45f7e;margin-top:20px}.letter-footer{text-align:center;margin-top:25px}
+.gift{width:170px;height:150px;position:relative;margin:35px auto 25px;cursor:pointer;filter:drop-shadow(0 15px 17px #a86a8433);transition:transform .3s}.gift:hover{transform:translateY(-7px) rotate(-2deg)}.gift-box{position:absolute;bottom:0;left:10px;width:150px;height:105px;border-radius:8px;background:linear-gradient(135deg,#e7a9bf,#ca7e9e)}.gift-lid{position:absolute;top:27px;left:0;width:170px;height:30px;border-radius:7px;background:linear-gradient(135deg,#f4cbd8,#d88da9);transition:transform .8s;transform-origin:left bottom}.ribbon{position:absolute;left:75px;top:27px;bottom:0;width:20px;background:#fff0e9}.bow{position:absolute;top:0;left:57px;width:58px;height:35px;border:9px solid #fff0e9;border-radius:50% 50% 8px 50%;transform:rotate(20deg)}.gift.open .gift-lid{transform:translate(-18px,-55px) rotate(-20deg)}.gift.open .gift-box{animation:giftGlow 1.2s infinite alternate}@keyframes giftGlow{to{box-shadow:0 0 40px #e5a7c2}}
+.final-msg{font:clamp(24px,6vw,34px)/1.35 'Caveat';color:#926d7e;max-width:530px;margin:0 auto}.final-msg strong{color:#ad6483}.confetti{position:fixed;z-index:20;top:-20px;pointer-events:none;animation:confettiFall 3.5s ease-in forwards}@keyframes confettiFall{to{transform:translate(var(--drift),110vh) rotate(720deg);opacity:0}}
+@media(max-width:420px){.count{gap:6px}.unit{min-width:58px;padding:10px 5px}.unit b{font-size:36px}.envelope-wrap{height:220px}.letter-shell{padding-left:29px;padding-right:22px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head>
+<body><div id="sky"></div><main class="wrap">
+<section class="screen active" id="home"><div class="hero">
+<div class="eyebrow">a little new year surprise</div><h1>Для Хамиды</h1><p>В эту новогоднюю ночь для тебя спрятано кое-что особенное. И это не просто письмо…</p>
+<div class="count"><div class="unit"><b id="days">00</b><small>дней</small></div><div class="unit"><b id="hours">00</b><small>часов</small></div><div class="unit"><b id="minutes">00</b><small>минут</small></div><div class="unit"><b id="seconds">00</b><small>секунд</small></div></div>
+<p id="status" style="font-size:16px">До полуночи осталось совсем немного ♡</p>
+<div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Открыть конверт"><div class="peek">только для тебя ♡</div><div class="env"><div class="flap"></div><div class="seal">♡</div></div></div>
+<button class="btn" id="openBtn" disabled>Открыть сюрприз</button><button class="skip" id="skipBtn">Посмотреть сейчас (предпросмотр)</button><div class="tiny">31 декабря · одна маленькая история для тебя</div>
+</div></section>
+<section class="screen" id="storyScreen"><div class="story">
+<div class="chapter active" data-step="0"><div class="kicker">01 · маленькое начало</div><h2>Сначала — одно желание</h2><div class="orbit"><div class="orb"></div><span class="sparkle s1">✧</span><span class="sparkle s2">✦</span></div><p class="lead">Пусть в новом году у тебя будет больше поводов улыбаться. Но прежде чем загадать желание… я хочу кое-что тебе сказать.</p><div class="story-actions"><button class="btn next">Продолжить →</button></div></div>
+<div class="chapter" data-step="1"><div class="kicker">02 · про нас</div><h2>Знаешь, что я ценю?</h2><div class="memory-card"><p>То, что мы можем рассказывать друг другу <em>абсолютно всё</em>. И смешное, и странное, и то, о чём непросто говорить.</p></div><p class="lead">С тобой не нужно притворяться кем-то другим. Можно просто быть собой. И это очень много значит.</p><div class="story-actions"><button class="ghost back">← Назад</button><button class="btn next">Дальше →</button></div></div>
+<div class="chapter" data-step="2"><div class="kicker">03 · важное</div><h2>Мы справлялись</h2><div class="orbit"><div class="orb"></div><span class="sparkle s1">♡</span><span class="sparkle s2">✧</span></div><p class="lead">У каждого из нас были свои трудности. Но мы находили время выслушать друг друга, поддержать и просто побыть рядом.</p><div class="memory-card"><p>Я никогда не воспринимал твоё доверие как что-то обычное. Для меня оно <em>действительно ценно</em>.</p></div><div class="story-actions"><button class="ghost back">← Назад</button><button class="btn next">Ещё кое-что →</button></div></div>
+<div class="chapter" data-step="3"><div class="kicker">04 · моё пожелание</div><h2>Для тебя в 2027-м</h2><div class="memory-card"><p>Пусть семейные проблемы постепенно решаются, экзамены проходят успешно, а хороших новостей становится намного больше.</p></div><p class="lead">Я хочу, чтобы тебе стало легче. Чтобы ты гордилась собой и чаще чувствовала себя счастливой.</p><div class="story-actions"><button class="ghost back">← Назад</button><button class="btn next">Открыть письмо →</button></div></div>
+<div class="chapter" data-step="4"><div class="kicker">05 · самое главное</div><h2>А теперь — письмо</h2><p class="lead">Всё, что я хотел сказать тебе, не уместилось в нескольких красивых фразах. Поэтому я написал целое письмо.</p><div class="orbit"><div class="orb"></div><span class="sparkle s1">✦</span><span class="sparkle s2">♡</span></div><div class="story-actions"><button class="ghost back">← Назад</button><button class="btn" id="showLetter">Прочитать письмо ♡</button></div></div>
+</div></section>
+<section class="screen" id="letterScreen"><article class="letter-shell"><div class="letter-head"><span>01 января 2027</span><span>для Хамиды ♡</span></div><div class="letter-text">
 <p class="big">ХАМИДААА, С НОВЫМ 2027 ГОДОМ!!! ❤️</p>
 <p>Ну что, вот и наступил ещё один год. И я очень хочу начать его с письма тебе, потому что есть кое-что, что я давно хотел сказать.</p>
-<p>Если честно, я даже не знаю, как описать, насколько я рад, что у меня есть <span class="highlight">такой человек, как ты</span>.</p>
-</div>
-<div class="page">
+<p>Если честно, я даже не знаю, как описать, насколько я рад, что у меня есть <span class="hl">такой человек, как ты</span>.</p>
 <p>Мы с тобой знаем друг о друге столько всего, сколько, наверное, не знают многие люди даже после долгих лет знакомства. Мы можем рассказывать друг другу то, что не рассказываем практически никому. Можем обсуждать абсолютно всё, делиться переживаниями, жаловаться, смеяться, иногда даже нести какую-то дичь ХАХАХА.</p>
-<p>И самое главное, что нам не нужно <span class="highlight">притворяться друг перед другом</span> кем-то другим.</p>
-</div>
-<div class="page">
+<p>И самое главное, что нам не нужно <span class="hl">притворяться друг перед другом</span> кем-то другим.</p>
 <p>У каждого из нас были свои трудности. У меня свои, у тебя свои. Иногда происходило столько всего, что даже не знаешь, с чего начать рассказывать. Но мы всё равно находили время друг для друга. Выслушивали, поддерживали, пытались понять и просто были рядом, когда это было необходимо.</p>
-<p>И я хочу, чтобы ты знала одну вещь: я никогда не воспринимал твоё доверие как что-то обычное. Для меня это действительно <span class="highlight">очень ценно</span>.</p>
-</div>
-<div class="page">
+<p>И я хочу, чтобы ты знала одну вещь: я никогда не воспринимал твоё доверие как что-то обычное. Для меня это действительно <span class="hl">очень ценно</span>.</p>
 <p>То, что ты можешь рассказать мне о своих переживаниях, поделиться тем, что тебя беспокоит, и не бояться, что тебя не поймут, значит для меня очень много.</p>
 <p>Я тоже могу быть с тобой настоящим. И это, наверное, одна из самых дорогих вещей в нашей дружбе.</p>
 <p>Знаешь, я не хочу, чтобы в новом году у тебя было всё идеально. Я просто хочу, чтобы тебе стало легче. Чтобы семейные проблемы постепенно решались, чтобы экзамены прошли успешно, чтобы ты меньше переживала из-за всего и наконец могла спокойно наслаждаться жизнью.</p>
-</div>
-<div class="page">
 <p>Я хочу, чтобы ты чаще получала хорошие новости, чтобы твои желания исполнялись, чтобы ты гордилась собой и никогда не забывала, сколько всего хорошего в тебе есть.</p>
 <p>И ещё я очень надеюсь, что мы с тобой не потеряем то, что у нас есть сейчас. Мне хочется, чтобы через год мы снова открывали подобное письмо, вспоминали 2027-й и понимали, сколько всего успели пережить вместе.</p>
 <p>Спасибо тебе за все наши разговоры. За доверие. За поддержку. За то, что даже в самые обычные дни ты становишься частью чего-то хорошего.</p>
-</div>
-<div class="page">
 <p>И пожалуйста, если когда-нибудь тебе покажется, что ты никому не можешь рассказать о том, что происходит внутри, помни, что со мной ты можешь говорить обо всём. Не нужно подбирать слова или делать вид, что всё хорошо.</p>
 <p>Я правда очень дорожу нашей дружбой. И надеюсь, что впереди у нас ещё огромное количество счастливых моментов.</p>
-<p><span class="highlight">Я очень хочу, чтобы этот год был добрым к тебе. Чтобы ты была счастлива. Чтобы всё, о чём ты молча мечтаешь, однажды стало реальностью.</span></p>
-<p class="center">С Новым годом, Хамида! ❤️</p>
+<p><span class="hl">Я очень хочу, чтобы этот год был добрым к тебе. Чтобы ты была счастлива. Чтобы всё, о чём ты молча мечтаешь, однажды стало реальностью.</span></p>
+<p style="text-align:center">С Новым годом, Хамида! ❤️</p>
 <p>И да, если ты дочитала всё это до конца, знай, что я реально очень долго это писал, ВЭХАХА ПУШКИН😅. Но ты заслуживаешь услышать всё это.❤️</p>
-<p class="signature">Твой друг ♡</p>
-<div class="end-heart">♡</div>
-</div>
-</div>
-<div class="controls">
-<button class="control" id="prevBtn" disabled>← Назад</button>
-<div class="progress" id="progress"></div>
-<button class="control" id="nextBtn">Дальше →</button>
-</div>
-</article>
-</section>
+<p class="sign">Твой друг ♡</p>
+</div><div class="letter-footer"><button class="btn" id="toGift">И ещё один сюрприз… ✨</button></div></article></section>
+<section class="screen" id="giftScreen"><div class="story"><div class="kicker">06 · на память</div><h2>Маленький подарок</h2><p class="lead">Он открывается только по твоему нажатию.</p><div class="gift" id="gift" role="button" tabindex="0" aria-label="Открыть подарок"><div class="gift-lid"></div><div class="gift-box"></div><div class="ribbon"></div><div class="bow"></div></div><div id="finalMessage" class="final-msg" hidden>Хамида, <strong>спасибо, что ты есть в моей жизни.</strong><br>Пусть 2027-й будет к тебе нежным. И пусть у нас впереди будет ещё миллион историй, над которыми мы будем смеяться. ❤️</div><div class="story-actions"><button class="ghost" id="restart">Вернуться в начало ↺</button></div></div></section>
+</main>
 <script>
-const target = new Date('2026-12-31T19:00:00Z').getTime();
-const $ = id => document.getElementById(id);
-const pad = n => String(n).padStart(2,'0');
-let unlocked = false, pageIndex = 0;
-function updateClock(){
- const left = Math.max(0,target-Date.now());
- const d=Math.floor(left/86400000), h=Math.floor(left%86400000/3600000), m=Math.floor(left%3600000/60000), s=Math.floor(left%60000/1000);
- $('days').textContent=pad(d);$('hours').textContent=pad(h);$('minutes').textContent=pad(m);$('seconds').textContent=pad(s);
- if(left===0){unlocked=true;$('openBtn').disabled=false;$('status').textContent='Уже 2027 год. Это письмо теперь твоё ♡';$('skipBtn').classList.add('hidden');}
-}
-setInterval(updateClock,1000);updateClock();
-function openLetter(){
- if(!unlocked && Date.now()<target && !previewMode)return;
- $('envelope').classList.add('opening');
- $('openBtn').disabled=true;
- setTimeout(()=>{$('letterView').classList.add('visible');$('letterView').setAttribute('aria-hidden','false');showPage(0);},850);
-}
-let previewMode=false;
-$('skipBtn').addEventListener('click',()=>{previewMode=true;$('status').textContent='Режим предварительного просмотра ♡';$('skipBtn').classList.add('hidden');$('openBtn').disabled=false;$('openBtn').textContent='Посмотреть письмо';$('envelope').classList.add('opening');setTimeout(()=>{$('letterView').classList.add('visible');$('letterView').setAttribute('aria-hidden','false');showPage(0);},450);});
-$('openBtn').addEventListener('click',openLetter);
-$('envelope').addEventListener('click',openLetter);
-$('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
-const pages=[...document.querySelectorAll('.page')];
-pages.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' active':'');$('progress').appendChild(d);});
-function showPage(i){
- pageIndex=Math.max(0,Math.min(pages.length-1,i));
- pages.forEach((p,n)=>p.classList.toggle('active',n===pageIndex));
- [...$('progress').children].forEach((d,n)=>d.classList.toggle('active',n===pageIndex));
- $('pageCount').textContent=pad(pageIndex+1)+' / '+pad(pages.length);
- $('prevBtn').disabled=pageIndex===0;
- $('nextBtn').textContent=pageIndex===pages.length-1?'Сначала ↺':'Дальше →';
-}
-$('prevBtn').addEventListener('click',()=>showPage(pageIndex-1));
-$('nextBtn').addEventListener('click',()=>showPage(pageIndex===pages.length-1?0:pageIndex+1));
-$('closeBtn').addEventListener('click',()=>{$('letterView').classList.remove('visible');$('letterView').setAttribute('aria-hidden','true');});
-$('letterView').addEventListener('click',e=>{if(e.target===$('letterView')){$('letterView').classList.remove('visible');$('letterView').setAttribute('aria-hidden','true');}});
-const sky=$('sky');
-for(let i=0;i<34;i++){const s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.width=s.style.height=(2+Math.random()*3)+'px';s.style.animationDelay=Math.random()*4+'s';sky.appendChild(s);}
-for(let i=0;i<20;i++){const s=document.createElement('i');s.className='snow';s.textContent='✧';s.style.left=Math.random()*100+'%';s.style.fontSize=(9+Math.random()*12)+'px';s.style.animationDuration=(9+Math.random()*13)+'s';s.style.animationDelay=(-Math.random()*18)+'s';sky.appendChild(s);}
-</script>
-</body>
-</html>
+const target=new Date('2026-12-31T19:00:00Z').getTime(),$=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');let unlocked=false,preview=false,step=0;
+function clock(){let t=Math.max(0,target-Date.now());$('days').textContent=pad(Math.floor(t/86400000));$('hours').textContent=pad(Math.floor(t%86400000/3600000));$('minutes').textContent=pad(Math.floor(t%3600000/60000));$('seconds').textContent=pad(Math.floor(t%60000/1000));if(!t){unlocked=true;$('openBtn').disabled=false;$('status').textContent='С Новым годом! Теперь сюрприз твой ♡';$('skipBtn').hidden=true;}}
+setInterval(clock,1000);clock();
+function confetti(){const chars=['✦','♡','✧','❀'];for(let i=0;i<42;i++){let e=document.createElement('i');e.className='confetti';e.textContent=chars[i%chars.length];e.style.left=Math.random()*100+'vw';e.style.color=['#d58da8','#f1c4d5','#fff','#b88aa0'][i%4];e.style.fontSize=(12+Math.random()*17)+'px';e.style.setProperty('--drift',(Math.random()*180-90)+'px');e.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4500);}}
+function screen(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function begin(){if(!unlocked&&!preview)return;$('envelope').classList.add('opening');$('openBtn').disabled=true;setTimeout(()=>{confetti();screen('storyScreen');},850);}
+$('openBtn').onclick=begin;$('envelope').onclick=begin;$('envelope').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();begin();}};
+$('skipBtn').onclick=()=>{preview=true;$('status').textContent='Предпросмотр сюрприза ♡';$('skipBtn').hidden=true;$('openBtn').disabled=false;$('openBtn').textContent='Посмотреть сюрприз';begin();};
+const chapters=[...document.querySelectorAll('.chapter')];function showStep(n){step=Math.max(0,Math.min(chapters.length-1,n));chapters.forEach((c,i)=>c.classList.toggle('active',i===step));}
+document.querySelectorAll('.next').forEach(b=>b.onclick=()=>showStep(step+1));document.querySelectorAll('.back').forEach(b=>b.onclick=()=>showStep(step-1));$('showLetter').onclick=()=>screen('letterScreen');$('toGift').onclick=()=>{confetti();screen('giftScreen');};
+function openGift(){if($('gift').classList.contains('open'))return;$('gift').classList.add('open');setTimeout(()=>{$('finalMessage').hidden=false;confetti();},550);}
+$('gift').onclick=openGift;$('gift').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}};$('restart').onclick=()=>{showStep(0);$('envelope').classList.remove('opening');$('openBtn').disabled=!unlocked&&!preview;screen('home');};
+const sky=$('sky');for(let i=0;i<48;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.width=s.style.height=(2+Math.random()*3)+'px';s.style.animationDelay=Math.random()*4+'s';sky.appendChild(s);}for(let i=0;i<28;i++){let s=document.createElement('i');s.className='snow';s.textContent=['✧','·','❄'][i%3];s.style.left=Math.random()*100+'%';s.style.fontSize=(9+Math.random()*14)+'px';s.style.animationDuration=(10+Math.random()*14)+'s';s.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(s);}
+document.addEventListener('pointerdown',e=>{if(e.target.closest('button,.envelope-wrap,.gift'))return;let h=document.createElement('span');h.textContent='✧';h.style.cssText='position:fixed;z-index:30;left:'+e.clientX+'px;top:'+e.clientY+'px;color:#c77f9b;font-size:22px;pointer-events:none;animation:twinkle 1s forwards';document.body.appendChild(h);setTimeout(()=>h.remove(),1000);});
+</script></body></html>
